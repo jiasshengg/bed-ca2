@@ -1,0 +1,14 @@
+/* add the transition effect */
+.card {
+    transition: transform 0.2s;
+}
+
+/*increase scale when hoevered over*/
+.card:hover {
+    transform: scale(1.05);
+}  
+
+/* increaase font size */
+p {
+    size : 50px ;
+}

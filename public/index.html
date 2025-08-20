@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Care Game - Adoption Center</title>
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./css/styles.css" rel="stylesheet"> <!-- stylesheet -->
+    <link href="./css//index.css" rel="stylesheet"> <!-- stylesheet -->
+</head>
+<body class="bg-dark text-white"> <!-- set bg to dark and text to white-->
+    <!-- navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top bg-black">
+        <div class="container">
+            <a class="navbar-brand" href="#">Pet Care Game</a> <!-- brand name-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span> <!-- hamburger menu for smaller screens-->
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Adoption Center</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html" id ="profileButton">Profile</a></li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href= "#" id="logoutButton">Logout</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.html" id = "registerButton">Register</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html" id = "loginButton">Login</a></li>
+                </ul>
+            </div>
+        </div>  
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="mb-4 text-center">Adoption Center</h1> <!-- heading-->
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <!-- card 1 -->
+                <div class="card h-100 bg-black">
+                    <img src="images/cat.jpg" class="card-img-top" alt="Cat">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-center">pet 1</h5>
+                        <ul class="card-text">
+                            <li>Breed: British Short Hair</li>
+                            <li>Personality: Playful and Friendly</li>
+                            <li>Likes: Likes to sleep</li>
+                            <li>Cost: 250 Points</li>
+                        </ul>
+                        <a href="#" class="btn btn-dark mt-auto" onclick="adoptPet('pet 1', 'British Shorthair')">Adopt pet 1</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <!-- card 2 -->
+                <div class="card h-100 bg-black">
+                    <img src="images/dog.jpg" class="card-img-top" alt="Dog">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-center">pet 2</h5>
+                        <ul class="card-text">
+                            <li>Breed: Golden Retriever</li>
+                            <li>Personality: Naughty and disobedient</li>
+                            <li>Likes: Likes to go on walks</li>
+                            <li>Cost: 250 Points</li>
+                        </ul>
+                        <a href="#" class="btn btn-dark mt-auto" onclick="adoptPet('pet 2', 'Golden Retriever')">Adopt pet 2</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <!-- card 3 -->
+                <div class="card h-100 bg-black">
+                    <img src="images/hamster.jpg" class="card-img-top" alt="Hamster">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-center">pet 3</h5>
+                        <ul class="card-text">
+                            <li>Breed: Hamster</li>
+                            <li>Personality: Lively and Bubbly</li>
+                            <li>Likes: Likes to wander around</li>
+                            <li>Cost: 250 Points</li>
+                        </ul>
+                        <a href="#" class="btn btn-dark mt-auto" onclick="adoptPet('pet 3', 'Hamster')">Adopt pet 3</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer text-center mt-4">
+        <div class="container">
+            <span>&copy; 2025 Pet Care Game. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- for alerts -->
+    <div id="alertContainer" class="position-fixed bottom-0 end-0 p-3">
+    </div>
+    
+    <!-- axios and bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- js files -->
+    <script src="./javascript/userNavbarToggle.js"></script>
+    <script src="./javascript/index.js"></script>
+
+</body>
+</html>
+

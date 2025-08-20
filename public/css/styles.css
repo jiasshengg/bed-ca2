@@ -1,0 +1,13 @@
+/* add margin to the bottom */
+.navbar {
+    margin-bottom: 20px;
+}
+
+/* making sure it is positioned at bottom right and above other elements*/
+#alertContainer {
+    z-index : 1050 ;
+    width : 400px ;
+    height : 75px ;
+    bottom : 30px ;
+}
+
